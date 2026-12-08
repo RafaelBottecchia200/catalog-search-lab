@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#202352"><title>Catalog Search Lab · Ranking workbench</title>
+<link rel="stylesheet" href="/style.css"><script type="module" src="/main.js"></script></head>
+<body>
+<header><strong>Catalog Search Lab</strong><a href="/evaluation.json">Evaluation data ↗</a></header>
+<main>
+  <div class="heading"><div><small>PRODUCT RETRIEVAL</small><h1>Ranking workbench</h1><p>Compare what three search strategies return for the same query.</p></div></div>
+  <section class="controls">
+    <form id="search"><label for="query">Search the catalog</label><div class="input"><input id="query" maxlength="160" required><button type="submit">Compare rankings</button></div></form>
+    <label for="cases">Curated queries</label><select id="cases"><option value="">Choose an evaluation query</option></select>
+    <p id="status" role="status"></p>
+  </section>
+  <div id="columns" class="grid"></div>
+</main>
+<template id="column">
+  <section class="column"><div class="columnhead"><h2></h2><span class="score"></span></div><p class="description"></p><ol></ol></section>
+</template>
+</body>
+</html>

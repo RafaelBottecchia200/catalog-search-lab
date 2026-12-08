@@ -1,0 +1,14 @@
+[
+ {"query":"AUD-104","kind":"Exact SKU","relevance":{"AUD-104":3}},
+ {"query":"KTC-005","kind":"Exact SKU","relevance":{"KTC-005":3}},
+ {"query":"OFF-095","kind":"Exact SKU","relevance":{"OFF-095":3}},
+ {"query":"KTC-033","kind":"Exact SKU","relevance":{"KTC-033":3}},
+ {"query":"block out train rumble during a commute","kind":"Paraphrase","relevance":{"AUD-104":3,"AUD-117":2,"AUD-210":1}},
+ {"query":"coffee stays hot and does not spill in my bag","kind":"Paraphrase","relevance":{"KTC-033":3,"KTC-039":2}},
+ {"query":"a way to make my dog eat more slowly","kind":"Paraphrase","relevance":{"PET-231":3}},
+ {"query":"a light for hiking at night without using my hands","kind":"Paraphrase","relevance":{"OUT-105":3,"OUT-106":1}},
+ {"query":"filter pollen and airborne pet dander","kind":"Product features","relevance":{"HOM-302":3}},
+ {"query":"water-resistant backpack 17-inch laptop","kind":"Product features","relevance":{"BAG-017":3,"BAG-015":1}},
+ {"query":"conical burr grinder for espresso","kind":"Product features","relevance":{"KTC-005":3,"KTC-010":1}},
+ {"query":"vertical mouse wireless","kind":"Product features","relevance":{"OFF-009":3}}
+]

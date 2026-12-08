@@ -1,0 +1,377 @@
+{
+  "macro_ndcg_at_5": {
+    "lexical": 0.57,
+    "semantic": 0.659,
+    "hybrid": 0.992
+  },
+  "cases": [
+    {
+      "query": "AUD-104",
+      "kind": "Exact SKU",
+      "relevance": {
+        "AUD-104": 3
+      },
+      "ndcg_at_5": {
+        "lexical": 1.0,
+        "semantic": 0.0,
+        "hybrid": 1.0
+      },
+      "ranked_skus": {
+        "lexical": [
+          "AUD-104"
+        ],
+        "semantic": [
+          "HOM-302",
+          "HOM-312",
+          "HOM-320",
+          "OUT-105",
+          "AUD-117"
+        ],
+        "hybrid": [
+          "AUD-104",
+          "HOM-302",
+          "HOM-312",
+          "HOM-320",
+          "OUT-105"
+        ]
+      }
+    },
+    {
+      "query": "KTC-005",
+      "kind": "Exact SKU",
+      "relevance": {
+        "KTC-005": 3
+      },
+      "ndcg_at_5": {
+        "lexical": 1.0,
+        "semantic": 0.0,
+        "hybrid": 1.0
+      },
+      "ranked_skus": {
+        "lexical": [
+          "KTC-005"
+        ],
+        "semantic": [
+          "AUD-117",
+          "OFF-095",
+          "OUT-106",
+          "OFF-022",
+          "AUD-380"
+        ],
+        "hybrid": [
+          "KTC-005",
+          "AUD-117",
+          "OFF-095",
+          "OUT-106",
+          "OFF-022"
+        ]
+      }
+    },
+    {
+      "query": "OFF-095",
+      "kind": "Exact SKU",
+      "relevance": {
+        "OFF-095": 3
+      },
+      "ndcg_at_5": {
+        "lexical": 1.0,
+        "semantic": 0.0,
+        "hybrid": 1.0
+      },
+      "ranked_skus": {
+        "lexical": [
+          "OFF-095"
+        ],
+        "semantic": [
+          "AUD-104",
+          "KTC-080",
+          "BAG-320",
+          "KTC-079",
+          "OUT-105"
+        ],
+        "hybrid": [
+          "OFF-095",
+          "AUD-104",
+          "KTC-080",
+          "BAG-320",
+          "KTC-079"
+        ]
+      }
+    },
+    {
+      "query": "KTC-033",
+      "kind": "Exact SKU",
+      "relevance": {
+        "KTC-033": 3
+      },
+      "ndcg_at_5": {
+        "lexical": 1.0,
+        "semantic": 0.0,
+        "hybrid": 1.0
+      },
+      "ranked_skus": {
+        "lexical": [
+          "KTC-033"
+        ],
+        "semantic": [
+          "OFF-095",
+          "AUD-117",
+          "OFF-022",
+          "OUT-106",
+          "KTC-080"
+        ],
+        "hybrid": [
+          "KTC-033",
+          "OFF-095",
+          "AUD-117",
+          "OFF-022",
+          "OUT-106"
+        ]
+      }
+    },
+    {
+      "query": "block out train rumble during a commute",
+      "kind": "Paraphrase",
+      "relevance": {
+        "AUD-104": 3,
+        "AUD-117": 2,
+        "AUD-210": 1
+      },
+      "ndcg_at_5": {
+        "lexical": 0.0,
+        "semantic": 0.947,
+        "hybrid": 0.947
+      },
+      "ranked_skus": {
+        "lexical": [],
+        "semantic": [
+          "AUD-104",
+          "AUD-117",
+          "AUD-930",
+          "KTC-005",
+          "BAG-410"
+        ],
+        "hybrid": [
+          "AUD-104",
+          "AUD-117",
+          "AUD-930",
+          "KTC-005",
+          "BAG-410"
+        ]
+      }
+    },
+    {
+      "query": "coffee stays hot and does not spill in my bag",
+      "kind": "Paraphrase",
+      "relevance": {
+        "KTC-033": 3,
+        "KTC-039": 2
+      },
+      "ndcg_at_5": {
+        "lexical": 0.0,
+        "semantic": 0.956,
+        "hybrid": 0.956
+      },
+      "ranked_skus": {
+        "lexical": [],
+        "semantic": [
+          "KTC-033",
+          "KTC-025",
+          "KTC-039",
+          "BAG-015",
+          "KTC-005"
+        ],
+        "hybrid": [
+          "KTC-033",
+          "KTC-025",
+          "KTC-039",
+          "BAG-015",
+          "KTC-005"
+        ]
+      }
+    },
+    {
+      "query": "a way to make my dog eat more slowly",
+      "kind": "Paraphrase",
+      "relevance": {
+        "PET-231": 3
+      },
+      "ndcg_at_5": {
+        "lexical": 0.0,
+        "semantic": 1.0,
+        "hybrid": 1.0
+      },
+      "ranked_skus": {
+        "lexical": [],
+        "semantic": [
+          "PET-231",
+          "PET-128",
+          "PET-155",
+          "PET-120",
+          "KTC-005"
+        ],
+        "hybrid": [
+          "PET-231",
+          "PET-128",
+          "PET-155",
+          "PET-120",
+          "KTC-005"
+        ]
+      }
+    },
+    {
+      "query": "a light for hiking at night without using my hands",
+      "kind": "Paraphrase",
+      "relevance": {
+        "OUT-105": 3,
+        "OUT-106": 1
+      },
+      "ndcg_at_5": {
+        "lexical": 0.0,
+        "semantic": 1.0,
+        "hybrid": 1.0
+      },
+      "ranked_skus": {
+        "lexical": [],
+        "semantic": [
+          "OUT-105",
+          "OUT-106",
+          "BAG-410",
+          "BAG-017",
+          "AUD-380"
+        ],
+        "hybrid": [
+          "OUT-105",
+          "OUT-106",
+          "BAG-410",
+          "BAG-017",
+          "AUD-380"
+        ]
+      }
+    },
+    {
+      "query": "filter pollen and airborne pet dander",
+      "kind": "Product features",
+      "relevance": {
+        "HOM-302": 3
+      },
+      "ndcg_at_5": {
+        "lexical": 0.0,
+        "semantic": 1.0,
+        "hybrid": 1.0
+      },
+      "ranked_skus": {
+        "lexical": [],
+        "semantic": [
+          "HOM-302",
+          "PET-120",
+          "PET-155",
+          "HOM-312",
+          "HOM-320"
+        ],
+        "hybrid": [
+          "HOM-302",
+          "PET-120",
+          "PET-155",
+          "HOM-312",
+          "HOM-320"
+        ]
+      }
+    },
+    {
+      "query": "water-resistant backpack 17-inch laptop",
+      "kind": "Product features",
+      "relevance": {
+        "BAG-017": 3,
+        "BAG-015": 1
+      },
+      "ndcg_at_5": {
+        "lexical": 0.917,
+        "semantic": 1.0,
+        "hybrid": 1.0
+      },
+      "ranked_skus": {
+        "lexical": [
+          "BAG-017"
+        ],
+        "semantic": [
+          "BAG-017",
+          "BAG-015",
+          "BAG-410",
+          "OFF-073",
+          "OUT-310"
+        ],
+        "hybrid": [
+          "BAG-017",
+          "BAG-015",
+          "BAG-410",
+          "OFF-073",
+          "OUT-310"
+        ]
+      }
+    },
+    {
+      "query": "conical burr grinder for espresso",
+      "kind": "Product features",
+      "relevance": {
+        "KTC-005": 3,
+        "KTC-010": 1
+      },
+      "ndcg_at_5": {
+        "lexical": 0.917,
+        "semantic": 1.0,
+        "hybrid": 1.0
+      },
+      "ranked_skus": {
+        "lexical": [
+          "KTC-005"
+        ],
+        "semantic": [
+          "KTC-005",
+          "KTC-010",
+          "KTC-025",
+          "KTC-033",
+          "KTC-039"
+        ],
+        "hybrid": [
+          "KTC-005",
+          "KTC-010",
+          "KTC-025",
+          "KTC-033",
+          "KTC-039"
+        ]
+      }
+    },
+    {
+      "query": "vertical mouse wireless",
+      "kind": "Product features",
+      "relevance": {
+        "OFF-009": 3
+      },
+      "ndcg_at_5": {
+        "lexical": 1.0,
+        "semantic": 1.0,
+        "hybrid": 1.0
+      },
+      "ranked_skus": {
+        "lexical": [
+          "OFF-009"
+        ],
+        "semantic": [
+          "OFF-009",
+          "OFF-022",
+          "OFF-045",
+          "OFF-073",
+          "OFF-095"
+        ],
+        "hybrid": [
+          "OFF-009",
+          "OFF-022",
+          "OFF-045",
+          "OFF-073",
+          "OFF-095"
+        ]
+      }
+    }
+  ]
+}
